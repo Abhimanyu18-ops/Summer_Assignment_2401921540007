@@ -23,6 +23,7 @@ Test
 | [0217-contains-duplicate](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0217-contains-duplicate/) | Easy |
 | [0239-sliding-window-maximum](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0283-move-zeroes](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0283-move-zeroes/) | Easy |
+| [0349-intersection-of-two-arrays](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0496-next-greater-element-i/) | Easy |
 | [0566-reshape-the-matrix](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0643-maximum-average-subarray-i/) | Easy |
@@ -40,6 +41,7 @@ Test
 | [0141-linked-list-cycle](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0141-linked-list-cycle/) | Easy |
 | [0217-contains-duplicate](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0242-valid-anagram/) | Easy |
+| [0349-intersection-of-two-arrays](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0383-ransom-note](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
@@ -58,6 +60,7 @@ Test
 | [0234-palindrome-linked-list](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0344-reverse-string/) | Easy |
+| [0349-intersection-of-two-arrays](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0392-is-subsequence](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0392-is-subsequence/) | Easy |
 | [0443-string-compression](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0443-string-compression/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
@@ -85,6 +88,7 @@ Test
 | [0049-group-anagrams](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0049-group-anagrams/) | Medium |
 | [0217-contains-duplicate](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0242-valid-anagram/) | Easy |
+| [0349-intersection-of-two-arrays](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -291,6 +295,7 @@ Test
 | ------- | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
+| [0349-intersection-of-two-arrays](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
