@@ -214,6 +214,7 @@ Test
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0009-palindrome-number](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0009-palindrome-number/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0231-power-of-two](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0231-power-of-two/) | Easy |
 | [0258-add-digits](https://github.com/Abhimanyu18-ops/Summer_Assignment_2401921540007/tree/main/0258-add-digits/) | Easy |
